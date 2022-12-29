@@ -165,8 +165,8 @@ Location
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Design base|M. Ihamäki|1h| 
+|Design base|A. Kinos|1h| 
+|Design relationships|M. Ihamäki|1h| 
+|Design relationships|A. Kinos|1h| 
 |||| 
