@@ -81,8 +81,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Recipecategory|db.Model||||| 
+|Recipecategory|db.Model|String(32)|Recipecategory |Uniquenes, default...| keys and foreign keys|
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
