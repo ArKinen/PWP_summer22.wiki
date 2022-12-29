@@ -99,8 +99,8 @@ Recipe
 Compartment
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|db.Column|db.Integer|Description of the attribute|primary_key=True| keys and foreign keys|
-|name|db.Column|db.String(32)|Description of the attribute|nullable=False, unique=True| keys and foreign keys|
+|id|db.Column|db.Integer|ID for the comparment|primary_key=True|NA|
+|name|db.Column|db.String(32)|Name of the compartment|nullable=False, unique=True| NA|
 |location|db.relationship|Instance|Decripes the relationship|Uniquenes, default...| back_populates="compartments"|
 |location_id|db.Column|db.Integer|ID for the location|unique=False| db.ForeignKey("location.id")|
 |ingredients|db.relationship|Instance|Decripes the relationship|Uniquenes, default...|back_populates="compartments"|
@@ -109,6 +109,7 @@ Compartment
 Ingredient
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 
 Recipe
