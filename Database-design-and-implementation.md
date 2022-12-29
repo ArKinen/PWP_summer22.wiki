@@ -96,12 +96,17 @@ Recipe
 |course|db.relationship|Instance|Decripes the relationship|NA|back_populates="recipes"| 
 |course_id|db.Column|db.Integer|NA|unique=False|db.ForeignKey("recipecategory.id", ondelete="SET NULL")| 
 
-Recipe
+Compartment
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|db.Column|db.Integer|Description of the attribute|primary_key=True| keys and foreign keys|
+|name|db.Column|db.String(32)|Description of the attribute|nullable=False, unique=True| keys and foreign keys|
+|location|db.relationship|Instance|Decripes the relationship|Uniquenes, default...| back_populates="compartments"|
+|location_id|db.Column|db.Integer|ID for the location|unique=False| db.ForeignKey("location.id")|
+|ingredients|db.relationship|Instance|Decripes the relationship|Uniquenes, default...|back_populates="compartments"|
+|recipes|db.relationship|Instance|Decripes the relationship|Uniquenes, default...| secondary=recipes, back_populates="compartments"|
 
-Recipe
+Ingredient
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
