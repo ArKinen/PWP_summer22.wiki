@@ -137,8 +137,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|DB Design|M. Ihamäki|3h| 
+|DB Design|A. Kinos|3h| 
+|REST API boiler plate|M. Ihamäki|6h| 
+|REST API boiler plate|A. Kinos| 6h| 
 |||| 
