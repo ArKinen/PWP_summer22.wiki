@@ -82,9 +82,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 Recipecategory
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|db.Model|Integer|primary_key=True|primary_key=True| NA|
+|id|db.Model|Integer|ID for recipe category|primary_key=True| NA|
 |course_type|db.Model|String(32)|Recipes course type|nullable=False, unique=False|NA|
-|recipes|db.relationship|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|back_populates="course"
+|recipes|db.relationship|Instance|Descripes the relationship |NA| back_populates="course"
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
