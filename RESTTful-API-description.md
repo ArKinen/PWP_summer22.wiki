@@ -107,7 +107,7 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Applications similar to K-ruoka, Foodie, MyFitnessPal could use the client for recipe information and ingredient shopping*
 
 
 
@@ -129,7 +129,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: *Storage management system. The API is pure REST and the type was selected due to previously done exercises*
 
 ---
 
