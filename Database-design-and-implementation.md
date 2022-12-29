@@ -109,18 +109,19 @@ Compartment
 Ingredient
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|db.Column|db.Integer|ID for the ingredient|primary_key=True| NA|
+|name|db.Column|db.String(16)|name for the ingredient| nullable=False| NA|
+|amount|db.Column|db.Integer|amount of the ingredient|nullable=True| NA|
+|compartment_id|db.Column|db.Integere|compartment id for the ingredient| unique=False| db.ForeignKey("compartment.id", ondelete="SET NULL")|
+|compartments|db.relationship|Instance|Descripes the relationship|NA|back_populates="ingredients"|
 
-Recipe
+Location
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|db.Column|db.Integer|ID for the location|Uniquenes, primary_key=True| NA|
+|name|db.Column|db.String(16)|name for the location| nullable=False| NA|
+|compartments|db.relationship|Instance|Descripes the relationship|NA| back_populates="location"|
 
-Recipe
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
