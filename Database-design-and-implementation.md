@@ -86,15 +86,35 @@ Recipecategory
 |course_type|db.Model|String(32)|Recipes course type|nullable=False, unique=False|NA|
 |recipes|db.relationship|Instance|Descripes the relationship |NA| back_populates="course"
 
+Recipe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Recipecategory|db.Model||||| 
-|Recipe|db.Model||||| 
-|Compartment|db.Model||||| 
-|Ingredient|db.Model||||| 
-|Location|db.Model||||| 
+|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|title|db.Model||||| 
+|ingredient|db.Model||||| 
+|compartment|db.Model||||| 
+|course|db.Model||||| 
+|course_id|db.Model||||| 
 
+Recipe
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+
+Recipe
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+
+Recipe
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+
+Recipe
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
