@@ -151,7 +151,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *API meets REST principles by utilizing GET,POST,PUT and DELETE features. Each resource has unique address*
 
 ---
 
