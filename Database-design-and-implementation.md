@@ -122,6 +122,7 @@ Location
 |name|db.Column|db.String(16)|name for the location| nullable=False| NA|
 |compartments|db.relationship|Instance|Descripes the relationship|NA| back_populates="location"|
 
+![Relationship diagram](https://github.com/ArKinen/PWP_summer22/blob/f6cfe61ff0e4dfb22cbafa728c53a145eea2deb3/REST_api/uploads/Programmable_Web_WhatAreWeGonnaEatAPI.svg)
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
