@@ -180,7 +180,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *REST API uses URL converters e.g /api/recipes/<recipe:recipe> *
 
 ---
 
@@ -197,7 +197,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: * In case for each REST command, the requirements can be validated from schema. Example: Title string, ingredient string, course string*
 
 ---
 
@@ -238,9 +238,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Resource design and implementation|M. Ihamäki|3h| 
+|Resource design and implementation|A. Kinos|3h| 
+|Converter design and implementation|M. Ihamäki|1h| 
+|Converter design and implementation|A. Kinos|1h| 
 
 
