@@ -82,19 +82,19 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 Recipecategory
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|db.Model|Integer|ID for recipe category|primary_key=True| NA|
-|course_type|db.Model|String(32)|Recipes course type|nullable=False, unique=False|NA|
+|id|db.Column|Integer|ID for recipe category|primary_key=True| NA|
+|course_type|db.Column|String(32)|Recipes course type|nullable=False, unique=False|NA|
 |recipes|db.relationship|Instance|Descripes the relationship |NA| back_populates="course"
 
 Recipe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|title|db.Model||||| 
-|ingredient|db.Model||||| 
-|compartment|db.Model||||| 
-|course|db.Model||||| 
-|course_id|db.Model||||| 
+|id|db.Column|db.Integer|ID for recipe|primary_key=True|NA|
+|title|db.Column|db.String(16)|Title for recipe|nullable=False, unique=True|NA| 
+|ingredient|db.Column|db.String(160)|Ingredients list|nullable=True, unique=True|NA| 
+|compartment|db.relationship|Instance|Decripes the relationship|secondary=recipes|back_populates="recipes"| 
+|course|db.relationship|Instance|Decripes the relationship|NA|back_populates="recipes"| 
+|course_id|db.Column|db.Integer|NA|unique=False|db.ForeignKey("recipecategory.id", ondelete="SET NULL")| 
 
 Recipe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
