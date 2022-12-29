@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *The API shows the relations between ingredients and recipes. When ingredients for certain meal is not available, the recipe shows amount 0 for the ingredient.*
+:pencil2: *The API shows the relations between ingredients and recipes. When ingredients for certain meal is not available, the recipe shows amount 0 for the ingredient. API relationship diagram ![Relationship diagram](https://github.com/ArKinen/PWP_summer22/blob/f6cfe61ff0e4dfb22cbafa728c53a145eea2deb3/REST_api/uploads/Programmable_Web_WhatAreWeGonnaEatAPI.svg)*
 
 ---
 
