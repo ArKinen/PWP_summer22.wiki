@@ -56,8 +56,10 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|RecipeCollection       |   /api/recipes/     |       Collection of recipes  |    GET, POST     |   YES   |
+|RecipeItem|     /api/recipes/<recipe:recipe>   |  single recipe from collection   |  GET, PUT, DELETE | YES|
+|IngredientsCollection|   /api/ingredients/   |    Collection of ingredients    |     GET,POST   |    YES   |
+|IngredientItem|     /api/ingredients/<ingredient:ingredient>    |   single ingredient from collection |   GET,PUT,DELETE  |   YES |
 
 ---
 
