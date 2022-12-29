@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: *What should we eat today Web API shows the possible meal recipes you can use to cook starter, dinner and dessert. The API shows the situation in the fridge and freezer compartments. Recipes and ingredients can be added, edited and removed. The API can be used online. *
 
 ---
 
