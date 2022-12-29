@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: *The API shows the relations between ingredients and recipes. When ingredients for certain meal is not available, the recipe shows amount 0 for the ingredient.*
 
 ---
 
