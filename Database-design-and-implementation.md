@@ -79,9 +79,12 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+Recipecategory
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Recipecategory|db.Model|String(32)|Recipecategory |Uniquenes, default...| keys and foreign keys|
+|id|db.Model|Integer|primary_key=True|primary_key=True| NA|
+|course_type|db.Model|String(32)|Recipes course type|nullable=False, unique=False|NA|
+|recipes|db.relationship|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|back_populates="course"
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
