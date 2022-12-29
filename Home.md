@@ -2,8 +2,8 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**What should we eat today** |    |                       
-|Author Arto Kinos|         |                 
-|Author Mika Ihamäki|         |                
+|Arto Kinos|         |                 
+|Mika Ihamäki|         |                
 |Author 3 name|         |                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
