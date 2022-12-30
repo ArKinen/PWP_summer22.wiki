@@ -62,7 +62,7 @@ Include a state diagram of your application, in which each resource is a state. 
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: *![State Machine Diagram](https://github.com/ArKinen/PWP_summer22/blob/6839a932a130abcd24200bcd0deb0588806d50bf/REST_api/uploads/REST_Client_State_machine_diagram.svg)*
 
 ---
 
