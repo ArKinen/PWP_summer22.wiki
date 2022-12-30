@@ -97,7 +97,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <strong>Put the link to your API documentation here</strong>
+:pencil2: <strong>http://localhost:5000/apidocs/</strong>
 
 
 ---
