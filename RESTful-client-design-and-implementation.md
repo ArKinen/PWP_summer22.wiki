@@ -149,7 +149,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: *State machine gives the workflow and the above screenshots give the views*
 
 ## Client implementation
 
@@ -182,7 +182,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2: *See screenshots above*
 
 ---
 
@@ -234,8 +234,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Diagram design|M. Ihamäki|2h| 
+|Diagram design|A. Kinos|2h| 
+|Client design and implementation|M. Ihamäki|10h| 
+|Client design and implementation|A. Kinos|10h| 
 |||| 
