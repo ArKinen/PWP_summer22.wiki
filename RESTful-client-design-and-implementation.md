@@ -120,7 +120,7 @@ Single Recipe view from show:
 
 Edit single recipe:
 
-![Client edit recipe](https://github.com/ArKinen/PWP_summer22/blob/81dd799e376ff568ed4f1fbd59c9cd34bb27beb0/REST_api/uploads/What_should_we_eat_edit_recipe.jpg)
+
 
 All ingredients from "ingredients":
 
