@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Database data management and processing should be improved by making more sophisticated data models. Ingredients information could be retrieved from actual fridge/freezer and automatically updated*
 
 
 
@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *More structured coding and testing. Continuous documentation during the project *
 
 
 
@@ -154,7 +154,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Database structure and javascript gave the biggest head aches*
 
 
 
@@ -192,14 +192,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *Exercise testers were flawed in Lovelace. More assistants would be needed - communication with teaching stuff was non-existing. There are still plenty of questions unanswered.*
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Analysis and improvements|M. Ihamäki|2h| 
+|Analysis and improvements|A. Kinos|2h| 
 |||| 
 |||| 
 |||| 
