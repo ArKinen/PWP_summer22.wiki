@@ -236,6 +236,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |:------: |:----------:|:----------------:|
 |Diagram design|M. Ihamäki|2h| 
 |Diagram design|A. Kinos|2h| 
-|Client design and implementation|M. Ihamäki|10h| 
-|Client design and implementation|A. Kinos|10h| 
+|Client design and implementation|M. Ihamäki|16h| 
+|Client design and implementation|A. Kinos|16h| 
 |||| 
