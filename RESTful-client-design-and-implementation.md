@@ -74,7 +74,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *[Write here your text](https://github.com/ArKinen/PWP_summer22/blob/e4bb33b244f72834829e5840c5b5fd6b7e810468/REST_api/uploads/use_case_diagram.jpg)
+:pencil2: *![Use Case Diagram](https://github.com/ArKinen/PWP_summer22/blob/e4bb33b244f72834829e5840c5b5fd6b7e810468/REST_api/uploads/use_case_diagram.jpg)
 
 *
 
