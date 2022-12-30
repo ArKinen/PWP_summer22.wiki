@@ -75,7 +75,15 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 
 :pencil2: *![Use Case Diagram](https://github.com/ArKinen/PWP_summer22/blob/e4bb33b244f72834829e5840c5b5fd6b7e810468/REST_api/uploads/use_case_diagram.jpg)
+Checks recipes available - RecipeColletion GET
+Pick up desired recipe - RecipeItem GET
+Sees the ingredients situation - Ingredients GET
 
+Adds a new recipe - RecipeCollection POST
+Add new ingredients - Ingredients POST
+
+Edit recipes - RecipeItem PUT
+Delete unwanted recipes - RecipeCollection DELETE
 *
 
 ---
