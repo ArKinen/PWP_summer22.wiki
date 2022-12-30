@@ -116,7 +116,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <strong>Write your description here</strong>
+:pencil2: <strong>Easy navigation through Mason link relations</strong>
 
 
 ---
@@ -124,7 +124,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Yaml/Swagger design and implementation|M. Ihamäki|3h| 
+|Yaml/Swagger design and implementation|A. Kinos|3h| 
 |||| 
 |||| 
