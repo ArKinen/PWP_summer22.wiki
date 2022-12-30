@@ -109,8 +109,9 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *![Client main page]
-Main page of the client API:(https://github.com/ArKinen/PWP_summer22/blob/81dd799e376ff568ed4f1fbd59c9cd34bb27beb0/REST_api/uploads/What_should_we_eat_MAIN.jpg)
+:pencil2: *
+Main page of the client API:
+![Client main page](https://github.com/ArKinen/PWP_summer22/blob/81dd799e376ff568ed4f1fbd59c9cd34bb27beb0/REST_api/uploads/What_should_we_eat_MAIN.jpg)
 
 Single Recipe view from show:
 ![Client recipe](https://github.com/ArKinen/PWP_summer22/blob/81dd799e376ff568ed4f1fbd59c9cd34bb27beb0/REST_api/uploads/What_should_we_eat_recipe.jpg)
